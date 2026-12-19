@@ -10,20 +10,20 @@ View our complete publication list on [Google Scholar](https://scholar.google.co
 
 ## Publication Metrics
 
-- **Total Publications**: 350 (333 peer-reviewed + 17 preprints)
-- **Total Citations**: 58,446 ([Google Scholar](https://scholar.google.com/citations?user=icweOB0AAAAJ&hl=en))
-- **h-index**: 107
-- **Most Cited Paper**: "Skyline: an open source document editor for creating and analyzing targeted proteomics experiments" (5,633 citations)
+- **Total Publications**: 349 (333 peer-reviewed + 16 preprints)
+- **Total Citations**: 58,683 ([Google Scholar](https://scholar.google.com/citations?user=icweOB0AAAAJ&hl=en))
+- **h-index**: 108
+- **Most Cited Paper**: "Skyline: an open source document editor for creating and analyzing targeted proteomics experiments" (5,648 citations)
 
 ![Publication and Citation Metrics](../assets/images/publication-metrics.png)
 
-*Last updated: December 04, 2026 — 350 publications*
+*Last updated: December 18, 2026 — 349 publications*
 
 ## Publications by Year
 
 <div class="publications-container">
 <div class="year-navigation">
-<button class="year-button active" onclick="showYear(event, '2026')">2026 (27)</button>
+<button class="year-button active" onclick="showYear(event, '2026')">2026 (26)</button>
 <button class="year-button" onclick="showYear(event, '2025')">2025 (22)</button>
 <button class="year-button" onclick="showYear(event, '2024')">2024 (13)</button>
 <button class="year-button" onclick="showYear(event, '2023')">2023 (19)</button>
@@ -135,7 +135,7 @@ Zelter A, Riffle M, Merrihew GE, Mutawe B, Shulman N, Sanders JA, Noble WS, John
 
 **Identification and characterization of a novel aldehyde metabolite of WIN18,446 and associated WIN18,446-ALDH1A2 protein adducts using mass spectrometry**
 Zelter A, Zhong G, Maes M, Hoopmann MR, Riffle M, Jaschob D, Carlson Ii EA, Nelson WL, Dalvie D, Moritz RL, Davis TN, MacCoss MJ, Isoherranen N
-*Drug metabolism reviews* 2026 Jun:1-20
+*Drug metabolism reviews* 2026 Nov;58(4):588-607
 <a href="https://pubmed.ncbi.nlm.nih.gov/42124481/">PubMed<span class="visually-hidden"> for &#8220;Identification and characterization of a novel aldehyde metabolite of WIN18,446 and associated WIN18,446-ALDH1A2 protein adducts using mass spectrometry&#8221;</span></a> | <a href="https://doi.org/10.1080/03602532.2026.2670538">DOI<span class="visually-hidden"> for &#8220;Identification and characterization of a novel aldehyde metabolite of WIN18,446 and associated WIN18,446-ALDH1A2 protein adducts using mass spectrometry&#8221;</span></a>
 
 **Multimodal analysis of molecular remodeling in aging spleen identified global and cell type specific changes**
@@ -152,11 +152,6 @@ Kerr HL, Krumm K, Myree N, Rybachok A, Dacek E, Irwin B, Jiang S, Caeiro L, Ande
 Wen B, Paez JS, Hsu C, Canzani D, Chang A, Shulman N, MacLean BX, Berg MD, Villén J, Fondrie WE, Pino LK, MacCoss MJ, Noble WS
 *bioRxiv : the preprint server for biology* 2026 Mar
 <a href="https://pubmed.ncbi.nlm.nih.gov/41959400/">PubMed<span class="visually-hidden"> for &#8220;Carafe2 enables high quality in silico spectral library generation for timsTOF data-independent acquisition proteomics&#8221;</span></a> | <a href="https://doi.org/10.64898/2026.03.27.714846">DOI<span class="visually-hidden"> for &#8220;Carafe2 enables high quality in silico spectral library generation for timsTOF data-independent acquisition proteomics&#8221;</span></a>
-
-**Serum proteomics reveals distinct phenotypic signatures to IL-6 blockade between two immunotherapies**
-Sniezek C, Plubell D, Vlajic K, Hoofnagle A, Wu CC, Buckner JH, Schweppe D, Speake C, MacCoss MJ
-*bioRxiv : the preprint server for biology* 2026 Mar
-<a href="https://pubmed.ncbi.nlm.nih.gov/41959136/">PubMed<span class="visually-hidden"> for &#8220;Serum proteomics reveals distinct phenotypic signatures to IL-6 blockade between two immunotherapies&#8221;</span></a> | <a href="https://doi.org/10.64898/2026.03.27.712461">DOI<span class="visually-hidden"> for &#8220;Serum proteomics reveals distinct phenotypic signatures to IL-6 blockade between two immunotherapies&#8221;</span></a>
 
 **Lecanemab alters basement membrane collagen IV in viable microvessels isolated from brains with high Alzheimer's disease neuropathology**
 Damodarasamy M, Hernandez GJ, Johnson RS, Keene CD, Latimer CS, MacCoss MJ, Banks WA, Erickson MA, Reed MJ
