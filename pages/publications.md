@@ -10,20 +10,20 @@ View our complete publication list on [Google Scholar](https://scholar.google.co
 
 ## Publication Metrics
 
-- **Total Publications**: 349 (333 peer-reviewed + 16 preprints)
-- **Total Citations**: 58,850 ([Google Scholar](https://scholar.google.com/citations?user=icweOB0AAAAJ&hl=en))
+- **Total Publications**: 350 (334 peer-reviewed + 16 preprints)
+- **Total Citations**: 59,032 ([Google Scholar](https://scholar.google.com/citations?user=icweOB0AAAAJ&hl=en))
 - **h-index**: 108
-- **Most Cited Paper**: "Skyline: an open source document editor for creating and analyzing targeted proteomics experiments" (5,665 citations)
+- **Most Cited Paper**: "Skyline: an open source document editor for creating and analyzing targeted proteomics experiments" (5,677 citations)
 
 ![Publication and Citation Metrics](../assets/images/publication-metrics.png)
 
-*Last updated: December 23, 2026 — 349 publications*
+*Last updated: December 31, 2026 — 350 publications*
 
 ## Publications by Year
 
 <div class="publications-container">
 <div class="year-navigation">
-<button class="year-button active" onclick="showYear(event, '2026')">2026 (26)</button>
+<button class="year-button active" onclick="showYear(event, '2026')">2026 (27)</button>
 <button class="year-button" onclick="showYear(event, '2025')">2025 (22)</button>
 <button class="year-button" onclick="showYear(event, '2024')">2024 (13)</button>
 <button class="year-button" onclick="showYear(event, '2023')">2023 (19)</button>
@@ -57,6 +57,11 @@ View our complete publication list on [Google Scholar](https://scholar.google.co
 <div id="year-2026" class="year-content active" markdown="1">
 
 ### 2026
+
+**Revisiting Resonance-Excitation Collision-Induced Dissociation for Data-Independent Acquisition**
+Hsu C, Heil LR, Wen B, McAlister G, Merrihew GE, Remes PM, Plubell DL, Melani R, Zabrouskov V, MacCoss MJ
+*Analytical chemistry* 2026 Dec
+<a href="https://pubmed.ncbi.nlm.nih.gov/43257578/">PubMed<span class="visually-hidden"> for &#8220;Revisiting Resonance-Excitation Collision-Induced Dissociation for Data-Independent Acquisition&#8221;</span></a> | <a href="https://doi.org/10.1021/acs.analchem.6c04824">DOI<span class="visually-hidden"> for &#8220;Revisiting Resonance-Excitation Collision-Induced Dissociation for Data-Independent Acquisition&#8221;</span></a>
 
 **Serum Extracellular Vesicle Proteomics Reveals Distinct Phenotypic Signatures of Anti-IL-6 and Anti-IL-6R Immunotherapies**
 Sniezek C, Plubell D, Vlajic K, Hoofnagle AN, Wu CC, Buckner JH, Schweppe DK, Speake C, MacCoss MJ
